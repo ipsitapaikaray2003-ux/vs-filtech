@@ -125,8 +125,8 @@ _Sent via vsfiltech.com/contact_`;
                 <div className="detail-text-box">
                   <span className="detail-label">Bengaluru Office</span>
                   <p className="detail-address">
-                    No 134, SMV Layout, 4th Block,<br />
-                    Kanakasri Layout 8th Cross, Bengaluru 560056
+                    2141, 1st Block, Sir M Vishweshwaraiah Layout,<br />
+                    Bengaluru - 560060
                   </p>
                   <span className="detail-hint">Client visits & technical consultations by appointment</span>
                 </div>
@@ -141,7 +141,7 @@ _Sent via vsfiltech.com/contact_`;
                   <span>VS Filtech Office (Bengaluru)</span>
                 </div>
                 <a 
-                  href="https://maps.google.com/?q=No+134+SMV+Layout+4th+Block+Kanakasri+Layout+8th+Cross+Bengaluru+560056" 
+                  href="https://maps.google.com/?q=2141+1st+Block+Sir+M+Vishweshwaraiah+Layout+Bengaluru+560060" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="map-ext-link"
@@ -152,7 +152,7 @@ _Sent via vsfiltech.com/contact_`;
               <div className="map-iframe-wrapper">
                 <iframe
                   title="VS Filtech Office Bengaluru"
-                  src="https://maps.google.com/maps?q=No%20134%20SMV%20Layout%204th%20Block%20Kanakasri%20Layout%208th%20Cross%20Bengaluru%20560056&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                  src="https://maps.google.com/maps?q=2141%2C%201st%20Block%2C%20Sir%20M%20Vishweshwaraiah%20Layout%2C%20Bengaluru%20560060&t=&z=14&ie=UTF8&iwloc=&output=embed"
                   width="100%"
                   height="260"
                   style={{ border: 0, minHeight: '260px' }}

@@ -69,7 +69,7 @@ const Footer = () => {
               {[
                 { Icon: MessageCircle, label: 'WhatsApp', href: 'https://wa.me/918496978456' },
                 { Icon: Mail, label: 'Email', href: 'mailto:info@vsfiltechcp.com' },
-                { Icon: MapPin, label: 'Location', href: 'https://maps.google.com/?q=No+134+SMV+Layout+4th+Block+Kanakasri+Layout+8th+Cross+Bengaluru+560056' },
+                { Icon: MapPin, label: 'Location', href: 'https://maps.google.com/?q=2141+1st+Block+Sir+M+Vishweshwaraiah+Layout+Bengaluru+560060' },
                 { Icon: Phone, label: 'Call', href: 'tel:+918496978456' }
               ].map(({ Icon, label, href }, idx) => (
                 <a 
@@ -139,7 +139,7 @@ const Footer = () => {
               <li className="footer-contact-item">
                 <MapPin size={18} className="footer-item-icon" />
                 <span className="footer-item-text">
-                  No 134, SMV Layout, 4th Block, Kanakasri Layout 8th Cross, Bengaluru 560056
+                  2141, 1st Block, Sir M Vishweshwaraiah Layout, Bengaluru - 560060
                 </span>
               </li>
               <li className="footer-contact-item">
